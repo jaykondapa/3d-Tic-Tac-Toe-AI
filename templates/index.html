@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>3D Tic Tac Toe</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+  <h1>3D Tic Tac Toe</h1>
+  <div class="controls">
+    <button onclick="startGame()">Start Game</button>
+    <button onclick="startGame('Easy')">Easy</button>
+    <button onclick="startGame('Difficult')">Difficult</button>
+    <button onclick="startGame('Insane')">Insane</button>
+
+  </div>
+  <div id="board"></div>
+  <div id="status">Press Start</div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
